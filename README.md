@@ -33,16 +33,21 @@ VS Code, the Notes column says so.
   primary commands, with VS Code/Zowe equivalents where confirmed
 - [`line-commands.md`](line-commands.md) — all 28 ISPF Edit line
   commands, with VS Code equivalents where confirmed
+- [`new-capabilities.md`](new-capabilities.md) — the other direction:
+  Z Open Editor features (symbol-aware navigation/refactoring,
+  copybook preview, outline view, real-time syntax checking) that
+  ISPF Edit has no command for at all
 - `ISPF-VSCode-mapping.bib` — bibliography for the reference sources used
 
 ## Sources
 
-Links verified 2026-09-04.
+Links verified 2026-09-07.
 
 | Key | Document |
 |-----|----------|
 | `VSCodeKeys` | [VS Code: Default Keyboard Shortcuts Reference](https://code.visualstudio.com/docs/reference/default-keybindings) |
 | `ZOpenEditorOverview` | [IBM Z Open Editor](https://ibm.github.io/zopeneditor-about/) |
+| `ZOpenEditorCodeChanges` | [Key editing features](https://ibm.github.io/zopeneditor-about/Docs/editor_codechanges.html) |
 | `ZOpenEditorHLASM` | [Making High Level Assembler code changes](https://ibm.github.io/zopeneditor-about/Docs/editor_codechanges_hlasm.html) |
 | `ZoweExplorer` | [Zowe Explorer for Visual Studio Code](https://docs.zowe.org/stable/getting-started/user-roadmap-zowe-explorer/) |
 | `ZoweSubmitJCL` | [Submitting JCL to compile, link, and run jobs](https://ibm.github.io/zopeneditor-about/Docs/zowe_submitjcl.html) |
@@ -50,10 +55,12 @@ Links verified 2026-09-04.
 
 ## Status
 
-Command tables complete for the commands each source documents. Not
-yet done: Z Open Editor's own HLASM-specific commands with no ISPF
-counterpart at all (Go to Definition, Peek Definition/References,
-Change All Occurrences, copybook hover-preview — genuinely new
-capabilities, not omissions from this table), and Zowe Explorer's
-dataset-utility-level actions (allocate, rename, copy datasets), which
-belong against ISPF's 3.4 dataset list commands rather than ISPF Edit.
+Command tables complete for the commands each source documents.
+**2026-09-07**: added `new-capabilities.md`, covering Z Open Editor's
+own commands with no ISPF counterpart at all (Go to Definition, Peek
+Definition/References, Change All Occurrences, Rename Symbol, Show
+Call Hierarchy, copybook hover-preview, outline view, real-time syntax
+checking — genuinely new capabilities, not omissions from the other
+two tables). Not yet done: Zowe Explorer's dataset-utility-level
+actions (allocate, rename, copy datasets), which belong against ISPF's
+3.4 dataset list commands rather than ISPF Edit.
