@@ -64,3 +64,5 @@ checking — genuinely new capabilities, not omissions from the other
 two tables). Not yet done: Zowe Explorer's dataset-utility-level
 actions (allocate, rename, copy datasets), which belong against ISPF's
 3.4 dataset list commands rather than ISPF Edit.
+
+[MANUALS.md](MANUALS.md) lists the reference manuals this project is read against, each with its local path and a URL to fetch it from.
